@@ -1,68 +1,47 @@
-# 6/8/19 
+# 30/7/19 
 
-Primero dos compañeros pasaron a la pizarra a escribir la bitácora de las dos clases pasadas, luego el profesor continúo explicando la materia. 
+Actividad de resúmenes, se dividió en pequeños grupos  
 
-Programa en ejecución, es un proceso 
+### 3.1 
 
-Como está cargado el programa en memoria es diferente dependiendo del lenguaje de programación  
+Las primeras computadoras no tenían memoria virtual solo física, no se podían ejecutar varios programas al mismo tiempo, problemas con la memoria, paralelismo con hilos, pero es de uso limitado, reubicación estática, se le sumaba una constante 
 
-En memoria solo se carga una copia del programa, aunque se ejecuten 3 procesos del mismo programa 
+### 3.2 
 
-## Memmory Layout C
+Espacio de direcciones  
 
-![Memmory Layout C](https://he-s3.s3.amazonaws.com/media/uploads/383f472.png)
+Noción de espacio de memoria para que se puedan ejecutar varios programas al mismo tiempo se encarga de ubicar varios programas en los hilos que no se están ocupando, intercambio, lo que no se está usando se mueve al disco duro, administración de memoria libre, llama al proceso que está ligado al otro 
 
-Exclusivo para un proceso especifico 
+### 3.3 
 
-Stack: LIFO (pila de platos) 
+Resumen Memoria virtual 
 
-Compuesto de stack frames (bloques en el stack), cada frame corresponde a una llamada de una función, se crea uno cada vez que se llama una función y cuando se realiza un return (o cuando se termina una ejecución de una función) se libera el stack frame (que sucede sobre un stack si se realiza una llamada recursiva) 
+El método memoria virtual fue ideado en 1961, el cual se divide en trozos llamados páginas, cada página es un rango continuo de direcciones estas páginas se asocian a memoria física pero no necesariamente todas ellas están en memoria para poder ejecutar el programa, Los programas hacen referencia a un conjunto de direcciones de memoria estas direcciones generadas por el programa se conocen como direcciones virtuales y forman el espacio de direcciones virtuales cuando no hay memoria virtual, esa información se envía a una MMU o memory management unit, unidad de administración de memoria. El espacio de direcciones virtuales se divide en unidades de tamaño fijo llamadas páginas, las unidades correspondientes en el espacio fijo se llaman marcos de páginas, las transferencias entre la RAM y el disco siempre son en páginas completas, un bit de presente ausente lleva el registro de cuales paginas están físicamente presentes en la memoria, cuando el programa hace referencia a una dirección que no está presente en la memoria física el CPU hace un fallo de página, El sistema operativo selecciona un marco de página que se utilice poco y lo escribe de vuelta al disco, en el funcionamiento de la MMU, el número de página se utiliza como índice en la tabla de páginas , se realiza un procedimiento y luego el registro de salida se coloca en el bus de memoria como la dirección de memoria física 
 
-Cada stack frame almacena un espacio de las variables automáticas de la función (variables que se necesitan crear dentro de la función), numero de línea donde se debe devolver cuando termine de ejecutar la función, argumentos o parámetros de la función. 
+## Explicación del profesor  
 
-El stack gestiona la memoria automáticamente, además el almacenamiento se libera automáticamente, se tiene interacción indirecta al meter cosas en la función  
+## Sistema Operativo:  
 
-**Heap:** No se gestiona de forma automática, se tiene interacción directa con asignación de memoria, liberación de memoria y hacer más grande el espacio de memoria 
+es software, se sitúa justamente por encima del hardware, nos provee dos funciones principales, procesa información, nos provee un API (librería para poder interactuar con un hardware, gracias a funciones previamente hechas) para abstraer (representación no exacta de la realidad) recursos, por ejemplo, utilizar un parlante encenderlo y subirle el volumen que el sistema operativo nos permite hacerlo por medio de drivers,  
 
-Como se habla con el heap: 
+Funciones principales: procesar información, almacenarla en memoria. Gestionar almacenamiento, gestión I/O 
 
-   *  Malloc: asignar memoria (buscar diferencia: malloc no inicializa calloc si, lo hace a 0) 
+Gestión de memoria, gestionar mi espacio de memoria RAM (mencionados de 3.1 a 3.3) 
 
-   *  Calloc: asignar memoria 
+Hay diferentes formas de gestionar la memoria, se desarrollaron gracias a la necesidad de multiprogramación que era ejecutar varios procesos al mismo tiempo 
 
-   *  Realloc: reasignar el tamaño en memoria 
-   *  Free: liberar espacio en memoria 
+El gestor de memoria se encarga de gestionar la memoria 
 
-Cuando se debe usar el heap o el stack: 
+* Gestión de memoria sin separación de la memoria física  
 
-En el **stack** no se declaran punteros en el heap si, además cuando se necesitan arreglos largos lo mejor es crear un puntero en el heap, cuando se necesita por mucho tiempo es mejor en el heap, si son estructuras que van a crecer dinámicamente use el heap 
+Solo se guarda directamente en la memoria física, el problema era la multiprogramación ya que la RAM se manejaba en un único bloque, una de las soluciones era intercambiar entre la RAM y la ROM el programa, también si el programa cabía en la RAM, entonces se ponían uno a la par del otro y cuando se necesitaba moverse una dirección especifica de memoria solo se sumaba la constante donde terminaba el programa anterior (reubicación estática). 
 
-Que es un puntero: cuyo valor se refiere a (o "apunta a") otro valor almacenado en otra parte de la memoria del ordenador utilizando su dirección. Es decir, no almacena un valor, solo apunta hacia el valor, es decir almacena un valor de memoria  
+Hilos: no todas las computadoras estaban preparadas para el manejo de hilos, intercambio y reubicación estática 
 
-Crear variables que están fuera del alcance de un método. Es decir, se comporta como una variable global. 
+* Espacio / Bloque de direcciones 
 
-Un puntero en C es un tipo de dato especial, donde cada tipo de dato especial tiene su respectivo puntero  
+Reubicación dinámica: Cuando se necesita la instrucción se recalcula la dirección, es decir se recalcula bajo demanda, cambio hacia multiprogramación, problema se mantenía que todavía se necesita todo el programa cargado en memoria 
 
-Los punteros todos ocupan un mismo espacio un integer aunque apunten a diferentes datos y el espacio en bytes que necesitan depende del lenguaje de programación que se esté utilizando pueden ser 1 byte, 2 bytes o 4 bytes. 
+* Memoria Virtual  
 
-13/8/19 
-
-Hicimos el quiz de manejo de memoria 
-
-Luego continuamos con la materia de punteros 
-
-Para que se necesita especificar el tipo al que apuntara un puntero, porque se necesita saber cuántos bytes se van a leer desde esa dirección de memoria además que se necesita para buscar errores en el código 
-
-Por otra parte, para asignar un valor a una variable del puntero se usa ela. 
-
-Cuando se referencia un puntero a NULL es decir a 0, derreferenciar un puntero es ir a esa posición en memoria y traerse el valor de esa dirección. 
-
-Se nos puso un ejemplo sobre que imprimian 3 lineas en un codigo y se obtuvo 6: 55 7: direccion de memoria 8: 55. 
-
-Sharing: es cuando se tiene más de un puntero apuntando a solo un espacio en memoria 
-
-Luego pasamos a la pizarra a escribir que sucedía con el sharing en unas líneas de código 
-
-Shallow copy: copiar la referencia no la data 
-
-Deep copy: copia la referencia y la data, es decir crea otra variable con otra referencia, pero con la misma data para deep copy se necesitan memcpy y strcpy 
+Cada programa se almacena en espacios de tamaño fijo llamado páginas, MMU: convierte direcciones virtuales en direcciones físicas (nada más), sino está en memoria física se llama page fault y se busca en memoria ROM  
