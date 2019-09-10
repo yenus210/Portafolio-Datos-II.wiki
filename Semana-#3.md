@@ -16,7 +16,7 @@ Exclusivo para un proceso especifico
 
 Stack: LIFO (pila de platos) 
 
-Compuesto de stack frames (bloques en el stack), cada frame corresponde a una llamada de una función, se crea uno cada vez que se llama una función y cuando se realiza un return (o cuando se termina una ejecución de una función) se libera el stack frame (que sucede sobre un stack si se realiza una llamada recursiva) 
+Compuesto de stack frames (bloques en el stack), cada frame corresponde a una llamada de una función, se crea uno cada vez que se llama una función y cuando se realiza un return (o cuando se termina una ejecución de una función) se libera el stack frame.
 
 Cada stack frame almacena un espacio de las variables automáticas de la función (variables que se necesitan crear dentro de la función), numero de línea donde se debe devolver cuando termine de ejecutar la función, argumentos o parámetros de la función. 
 
