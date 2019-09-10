@@ -1,2 +1,7 @@
 * [Semana #1](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%231#23719)
 * [Semana #2](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%232)
+* [Semana #3](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%233)
+* [Semana #4](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%234)
+* [Semana #5](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%235)
+* [Semana #6](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%236)
+* [Semana #7](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%237)
