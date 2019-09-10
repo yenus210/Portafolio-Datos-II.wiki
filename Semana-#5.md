@@ -2,21 +2,23 @@
 
 Paso un compañero a resumir la materia de la clase pasada. 
 
+### Se continua con la materia
+
 Si se usa int vec[5] se almacenan de manera continua en un bloque continuo  
 
 Se realizan un par de actividades en parejas, la primer sobre recorrer un vector y luego sobre hacer un swap de punteros 
 
-Int *pointer1 = 30; 
+    Int *pointer1 = 30; 
 
-Int *pointer2 = 45; 
+    Int *pointer2 = 45; 
 
-Int *temp = pointer1; 
+    Int *temp = pointer1; 
 
-Pointer1 = pointer2; 
+    Pointer1 = pointer2; 
 
-Pointer2= temp; 
+    Pointer2= temp; 
 
-Referencia: Lo mismo que un puntero, solo que cambia según el lenguaje de programación y se utiliza de manera parecida a los punteros, de manera más implícita además se usan punteros en C y referencias en C++. 
+**Referencia**: Lo mismo que un puntero, solo que cambia según el lenguaje de programación y se utiliza de manera parecida a los punteros, de manera más implícita además se usan punteros en C y referencias en C++. 
 
 Pasando parámetros por valor, es cuando en un método se recibe una variable y solo se hace una copia de ella, es decir no se modifica la misma. 
 
@@ -28,7 +30,7 @@ En C++ se usa el new y el delete
 
 Averiguar para que se usa -> 
 
-Garbage colector: Lo usan lenguajes de programación como Java que no utiliza los punteros de manera explícita. 
+**Garbage colector**: Lo usan lenguajes de programación como Java que no utiliza los punteros de manera explícita. 
 
 # 22/8/19 
 
@@ -52,9 +54,9 @@ Son instrucciones finitas y precisas para resolver un problema, debe ser efectiv
 
 Como se representa un algoritmo:  
 
-Pseudocodigo, lenguaje natural, lenguaje formal, diagrama de flujo 
+**Pseudocodigo**, lenguaje natural, lenguaje formal, diagrama de flujo 
 
-Análisis de algoritmos 
+**Análisis de algoritmos** 
 
 Metodología para estimar el consumo de recursos en un algoritmo 
 
@@ -66,14 +68,14 @@ Como determinar qué tan bueno es un programa: El tiempo (CPU) cuanto tiempo dur
 
 Mediciones 
 
-Empíricos: Benchmark 
+* Empíricos: Benchmark 
 
-Simulacional: información simulada, casos de prueba 
+* Simulacional: información simulada, casos de prueba 
 
-Analítico: modelos matemáticos 
+* Analítico: modelos matemáticos 
 
 Complejidad computacional, clasifica problemas según su dificultad 
 
-Complejidad en tiempo: calcular el tiempo que toma el programa, se va a enfocar en operaciones básicas, es decir primitivas 
+* Complejidad en tiempo: calcular el tiempo que toma el programa, se va a enfocar en operaciones básicas, es decir primitivas 
 
-Analizar la tasa de crecimiento de una función y contar instrucciones elementales. 
+* Analizar la tasa de crecimiento de una función y contar instrucciones elementales. 
