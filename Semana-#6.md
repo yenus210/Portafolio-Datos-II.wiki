@@ -23,17 +23,17 @@ No se cuentan las ipc sino que se cuentan la cantidad de instrucciones elemental
 Algunos de ellos son: operaciones aritméticas básicas, bitwise operations, operadores logiocs, jumps (returns), asignación de variables y su declaración 
 Tarea: Porque i++ y i=i+1 tienen diferente T: porque uno busca la variable y la suma ademas de asignarla ,en cambio el otro solo la suma.
 
-Se realizo una actividad de calcular los T de una serie de código  
+Se realizo una actividad de calcular los T de el siguiente código  
 
-     Boolean search (int arr[], int n, int num) { 4T 
+     Boolean search (int arr[], int n, int num) { 
 
-     Boolean flag = false; 2T 
+     Boolean flag = false;
 
-     For (int i = 0; i<n; i++) { 4T 
+     For (int i = 0; i<n; i++) {
 
-     If( arr[i]==num){ 2T 
+     If( arr[i]==num){
 
-     Flag = true; 1T 
+     Flag = true; 
 
      Break; 
 
@@ -41,19 +41,51 @@ Se realizo una actividad de calcular los T de una serie de código
 
      } 
  
-     Return flag; 1T 
+     Return flag;
 
      } 
 
-     Total Time FOR: 2T+N(statement T +T) + (N+1)T  
+### Total Time FOR: 2T+N(statement T +T) + (N+1)T  
 
 # 27/8/2019 #2 
+Algoritmos de búsqueda
+* Búsqueda Secuencial:
+Se busca uno a uno secuencialmente el dato
+* Búsqueda Binaria:
+Se busca a partir de la mitad del vector y se va comparando por mitades, asi reduce el tiempo de ejecución considerablemente, necesita la lista ordenada
+* Búsqueda por Interpolación:
+Utiliza el siguiente metodo para ir dividiendo la lista en partes, ademas tambien nevesita la lista ordenada
+    middle = low + ((number-array[low])*(high-low))/(array[high]-array[low]);
+
+### Hashing
+
+Mapear un conjunto grande de datos en uno más pequeño. Llave - índice Algunos métodos:
+
+* Restas sucesivas:
+Resta un numero especifico para encontar la llave
+* Aritmética Modular:
+Usa los números primos, utiliza el residuo % para ello
+* Mid-Square:
+Eleva la llave a la 2 y toma los numeros del centro para usarlo de llave
+* Método truncado:
+Ignora algunas partes de la llave
+* Folding:
+Separa partes de la lave y luego le aplica operaciones aritmeticas basicas.
+
+¿Cuál es el principal problema de los hash?
+
+### Colisiones:
+
+Dos o más llaves con el mismo índice son prácticamente inevitableshay que escoger la función donde menos se den son recurso-demandantes 
+
+### Tarea: "Cómo lidiar con colisiones"
+Se le aplican operaciones aritmeticas basicas para aumentar su valor y asi cuando se busquen y no se encuentre se continue su  busqueda un poco mas abajo
 
 # 29/8/2019 
 
 Primero se realiza un resumen de la clase, luego se comentan las tareas morales 
 
-Pathfinding 
+### Pathfinding 
 
 Busca la ruta más corta entre dos puntos, usado para resolver laberintos, basado en dijkstra, se puede abstraer que encuentra la ruta más corta analizando los nodos más cercanos  
 
