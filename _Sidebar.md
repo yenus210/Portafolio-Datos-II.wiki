@@ -5,4 +5,3 @@
 * [Semana #5](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%235)
 * [Semana #6](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%236)
 * [Semana #7](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%237)
-* [Semana #8](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%238)
