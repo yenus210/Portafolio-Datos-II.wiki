@@ -10,7 +10,7 @@ Compuesta por dos partes para comprimir :
 Resultado es un diccionario de caracteres
 [offset, longitud, carácter siguiente]
 
-## LZZ8
+## LZ78
 Es un diccionario explícito
 * Los algoritmos LZ78 logran la compresión al reemplazar las ocurrencias repetidas de
 datos con referencias a un diccionario que se basa en el flujo de datos de entrada.
