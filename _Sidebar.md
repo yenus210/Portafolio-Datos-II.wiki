@@ -11,3 +11,6 @@
 * [**Semana #11**](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%2311)
 * [**Semana #12**](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%2312)
 * [**Semana #13**](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%2313)
+* [**Semana #14**](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%2314)
+* [**Semana #15**](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%2315)
+* [**Semana #16**](https://github.com/yenus210/Portafolio-Datos-II/wiki/Semana-%2316)
