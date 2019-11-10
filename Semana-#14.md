@@ -1,11 +1,13 @@
 # 24/10/2019
+Esta clase tardó una hora
+
 ## LZ77
 LZ77, también conocido como LZ1, es un algoritmo
 sin pérdida, el cual se utiliza cuando la información a comprimir es crítica y no se
 puede perder información
 
 Compuesta por dos partes para comprimir :
-1.  Buffer de anticipación
+1. Buffer de anticipación
 2. Buffer de búsqueda
 Resultado es un diccionario de caracteres
 [offset, longitud, carácter siguiente]
