@@ -1,4 +1,5 @@
 # 15/10/2019
+Se realizó un juego de buscar diferencias 
 
 **Raid 1+0**, mirroring y striping, stripes a través de todos los discos, los discos primarios tienen espejos en los secundarios, mínimo 4, redundancia excelente, excelente rendimiento, la mejor opción para información critica 
 
