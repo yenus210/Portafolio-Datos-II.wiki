@@ -5,7 +5,7 @@
 
 Como seleccionar un patrón de diseño, no forzar las cosas, preguntarse qué queremos resolver, que cosas podrían cambiar después de manera que no tenga que cambiar el diseño  
 
-**Calidad en Software ** 
+**Calidad en Software** 
 
 QA, QC, Testing  
 
@@ -75,11 +75,11 @@ Se alcanza la mayor cantidad de generaciones, no hay cambio en el material gené
 
 Intente usar representaciones de tamaño fijo, se puede facilitar la reproducción 
 
-**Vector de bits:  **
+**Vector de bits:**
 
 Arreglos que guardan bits, no desperdicia espacio, el tipo bit no existe en algunos lenguajes de programación, se trabaja con mayores datos 
 
-**Fitness Function **
+**Fitness Function**
 
 Se define sobre la representación genética, mide la calidad de una solución dada, define cual solución tiene más probabilidades de sobrevivir y reproducir. 
 
