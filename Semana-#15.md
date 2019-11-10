@@ -3,7 +3,7 @@ El profesor nos dio una breve introducción a SQL, en la cual creamos una base d
 
 ### Script para crear una tabla en SQL
 
-CREATE TABLE Nota(
+`CREATE TABLE Nota(
 idCurso varchar(50) NOT NULL,
 carnet varchar(10) NOT NULL,
 nota int NOT NULL,
@@ -11,4 +11,4 @@ FOREIGN KEY (idCurso) REFERENCES
 Curso(idCurso),
 FOREIGN KEY (carnet) REFERENCES
 Estudiante(carnet),
-);
+);`
