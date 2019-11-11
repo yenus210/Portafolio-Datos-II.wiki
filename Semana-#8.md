@@ -69,15 +69,15 @@ The unified modelling language user guide Libro
 
 **Patrón de diseño**: patrón: regularidad que se puede discernir, expertos programadores reutilizan soluciones que sirvieron en el pasado, el patrón no da la solución inmediata, sino que da solo una parte de la solución, patrón de diseño: solución reutilizable general para un problema común en un contexto especifico, descripción de las comunicaciones entre objetos y clases para solucionar un problema en específico, un patrón en una buena práctica ya probada conocidos mundialmente Cada patrón tiene un nombre, problema, solución y consecuencias. 
 
-Patrones se clasifican en dos categorias: proposito, scope: si aplica para clases u objetos 
+Patrones se clasifican en dos categorías: propósito, scope: si aplica para clases u objetos 
 
-**Creacionales**: como se crea un objeto, abstrae el proceso de instanciación, ayuda que el sistema sea independiente, oculta como se crean las instanicas 
+**Creacionales**: como se crea un objeto, abstrae el proceso de instanciación, ayuda que el sistema sea independiente, oculta como se crean las instancias 
 
 **estructural**: composición entre clases u objetos, Comportamiento: como las clases u objetos se comportan  
 
 **Builder**: separa la construcción de un objeto complejo y hacerla por separado 
 
-Patrones estructurales, relacionados a composición entre objetos y clases  
+Patrones estructurales, relacionados con composición entre objetos y clases  
 
 **Fachada**: definir una interfaz de alto nivel que unificar todos los subsistemas, por lo tanto, ya no se puede entrar directamente a los subsistemas 
 
