@@ -48,5 +48,6 @@ ________________________________________________________________________________
 `SELECT E.carnet, N.idCurso, N.nota FROM Estudiante E INNER JOIN Notas N ON E.carnet = N.carnet WHERE E.carnet IN (2018114278)`
 
  
-
+## Mapa conceptual Realizado
+![mapa conceptual](https://github.com/yenus210/Portafolio-Datos-II/blob/master/MapaConceptualAlgoritmos.png)
 
