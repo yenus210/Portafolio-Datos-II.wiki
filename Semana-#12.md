@@ -20,5 +20,6 @@ Quiz #6 y una actividad de realizar una tabla comparativa entre RAIDs
 **RAID 5**: Striping a nivel de bloque, paridad distribuida, provee redundancia, es decir, aunque un disco falle, lee rápido, escribe lento por calcula paridad, total espacio disponible, ((total disk –1) *disco duro más pequeño), entre más dispositivos es más eficiente, con la garantía de no perdida; provee redundancia pero afecta la velocidad ya que cada vez que se lee esa información se debe ir a reconstruirla, técnica XOR para reconstruir datos y crear parity
 
 **RAID 6**: Striping bloque, doble paridad, tolerancia a fallos 
-  
-## imagen
+
+## Tabla de comparación entre RAIDs
+![raid](https://github.com/yenus210/Portafolio-Datos-II/blob/master/ComparacionRAID.png)
