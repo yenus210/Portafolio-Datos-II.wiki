@@ -6,11 +6,11 @@ Hicimos el quiz de manejo de memoria
 
 Para que se necesita especificar el tipo al que apuntara un puntero, porque se necesita saber cuántos bytes se van a leer desde esa dirección de memoria además que se necesita para buscar errores en el código 
 
-Por otra parte, para asignar un valor a una variable del puntero se usa ela. 
+Por otra parte, para asignar un valor a una variable del puntero se usa el "*". 
 
 Cuando se referencia un puntero a NULL es decir a 0, derreferenciar un puntero es ir a esa posición en memoria y traerse el valor de esa dirección. 
 
-Se nos puso un ejemplo sobre que imprimian 3 lineas en un codigo y se obtuvo 6: 55 7: direccion de memoria 8: 55. 
+Se nos puso un ejemplo sobre que imprimían 3 líneas en un código y se obtuvo 6: 55 7: dirección de memoria 8: 55. 
 
 **Sharing**: es cuando se tiene más de un puntero apuntando a solo un espacio en memoria 
 
