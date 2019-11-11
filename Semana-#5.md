@@ -22,13 +22,13 @@ Se realizan un par de actividades en parejas, la primer sobre recorrer un vector
 
 Pasando parámetros por valor, es cuando en un método se recibe una variable y solo se hace una copia de ella, es decir no se modifica la misma. 
 
-Pasando parámetros por referencia, en este caso si se modifica la variable ya que al método se le está pasando el ´puntero, su dirección de memoria. 
+Pasando parámetros por referencia, en este caso si se modifica la variable ya que al método se le está pasando el puntero, su dirección de memoria. 
 
 En C se usa el malloc y el free 
 
 En C++ se usa el new y el delete 
 
-Averiguar para que se usa -> 
+Averiguar para que se usa ⇾ 
 
 **Garbage colector**: Lo usan lenguajes de programación como Java que no utiliza los punteros de manera explícita. 
 
