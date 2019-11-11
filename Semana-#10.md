@@ -40,7 +40,7 @@ No es determinístico, es decir podría fallar o nunca terminar de ejecutarse, a
 
 Algoritmos numéricos, Algoritmos La Vegas, Algoritmos Monte Carlo. 
 
-**Una página web** es un documento que se puede acceder desde world wide web, están escritas en código como HTML, XML, JS; existen paginas estáticas que ya están en el servidor y que se deben cambiar desde un servidor, paginas dinámicas, que cambian según el usuario 
+**Una página web** es un documento que se puede acceder desde world wide web, están escritas en código como HTML, XML, JS; existen páginas estáticas que ya están en el servidor y que se deben cambiar desde un servidor, páginas dinámicas, que cambian según el usuario 
 
 **Web Application** es código que se puede correr desde un browser, tiene varias capas: UI, capa lógica, Data Layer y para eso se necesita, un Browser, que se conecta con un web server y el mismo se conecta con una DB  
 
